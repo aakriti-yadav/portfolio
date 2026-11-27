@@ -82,3 +82,62 @@ h1, h2, h3, h4 {
     color: var(--cream);
     transform: tranlateY(-2px);
 }
+
+/* navbar */
+.nav-bar {
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.95);
+    border-bottom: 1px solid rgba(48, 35, 31, 0.08);
+    transition: background 0.4s ease;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0auto;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 18px;
+    color: var(--chocolate);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+}
+
+.nav-link {
+    font-size: 14px;
+    color: var(--chocolate);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--sunset);
+}
+
+.nav-cta {
+    font-size: 14px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: var(--chocolate);
+    color: var(--cream);
+    text-decoration: none;
+    transition: background 0.25s ease;
+}
+
+.nav-cta:hover {
+    background: var(--coffee);
+}
