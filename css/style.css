@@ -1,0 +1,84 @@
+/* colors used across the site */
+:root {
+    --cream: #F7F0E8;
+    --sunset: #E99A7A;
+    --dusty-pink: #E7B8C5;
+    --lavender: #B8AED4;
+    --coffee: #7A5948;
+    --chocolate: #30231F;
+    --night: #1A1420;
+    --strawberry: #C94F68;
+}
+
+/* reset browser defauls */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* one gradient for the whole page, cream at the top to midnight at the bottom */
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--chocolate);
+    background: linear-gradient(
+        180deg,
+        #F7F0E8 0%,
+        #FFF8F0 12%,
+        #E7B8C5 32%,
+        #B8AED4 55%,
+        #2A2435 75%,
+        #1A1420 100%
+    );
+    overflow-x:hidden;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+/* shared bits used by several sections */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.btn {
+    display: inline-block;
+     padding: 14px 32px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    border: 1.5px solid var(--chocolate);
+    transition: all 0.25s ease;
+}
+
+.btn-primary {
+    background: var(--chocolate);
+    color: var(--cream);
+}
+
+.btn-primary:hover {
+    background: var(--coffee);
+    border-color: var(--coffee);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--chocolate);
+}
+
+.btn-secondary:hover {
+    background: var(--chocolate);
+    color: var(--cream);
+    transform: tranlateY(-2px);
+}
