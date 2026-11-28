@@ -250,7 +250,7 @@ img {
     font-size: 12px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--sunset);
+    color: #fa6739;
     font-weight: 600;
     margin-bottom: 20px;
 }
@@ -410,7 +410,7 @@ img {
     font-size: 11px;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--sunset);
+    color: #7E3822;
     font-weight: 600;
     margin-bottom: 12px;
 }
@@ -586,7 +586,7 @@ img {
 
 .edu-uni {
     font-size: 15px;
-    color: var(--coffee);
+    color: #4A3F3B;
     margin-bottom: 16px;
 }
 
@@ -597,7 +597,7 @@ img {
     background: rgba(233, 154, 122, 0.25);
     font-size: 12px;
     font-weight: 600;
-    color: var(--coffee);
+    color: #30231F;
 }
 
 .edu-terms {
@@ -638,8 +638,8 @@ img {
     font-size: 11px;
     letter-spacing: 1px;
     font-weight: 600;
-    color: var(--coffee);
-    opacity: 0.8;
+    color: #4A3F3B;
+    opacity: 1;
 }
 
 @media (max-width: 800px) {
