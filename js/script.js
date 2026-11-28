@@ -28,3 +28,28 @@ modals.forEach(m => {
 document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeModals();
 });
+
+// navbar goes dark once we reach the skills section
+const navEl = document.getElementById('navbar');
+const skillsEl = document.getElementById('skills');
+
+const checkNav = () => {
+    const trigger = skillsEl.offsetTop - 80;
+    navEl.classList.toggle('nav-dark', window.scrollY > trigger);
+};
+window.addEventListener('scroll', checkNav, { passive: true });
+window.addEventListener('resize', checkNav);
+checkNav();
+
+// fade things in as they scroll into view
+const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+        if (en.isIntersecting) en.target.classList.add('in');
+    });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// skills light up one after another, like stars
+document.querySelectorAll('.skill-badge').forEach((b, i) => {
+    b.style.transitionDelay = (i % 12) * 90 + 'ms';
+});

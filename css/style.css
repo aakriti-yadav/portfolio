@@ -765,3 +765,56 @@ img {
     .contact { padding: 80px 0 64px; }
     .contact-title { font-size: 38px; }
 }
+
+/* navbar on the dark part of the page */
+.nav-bar.nav-dark {
+    background: rgba(26, 20, 32, 0.85);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-bar.nav-dark .nav-logo,
+.nav-bar.nav-dark .nav-link {
+    color: #E8E3F0;
+}
+
+.nav-bar.nav-dark .nav-cta {
+    background: var(--cream);
+    color: var(--chocolate);
+}
+
+/* things fade up when they scroll into view, the JS adds .in */
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.in {
+    opacity: 1;
+    transform: none;
+}
+
+/* badges keep their hover colors alongside the reveal */
+.skill-badge {
+    transition: opacity 0.8s ease, transform 0.8s ease, background 0.3s ease, border-color 0.3s ease;
+}
+
+/* hero fades in on load */
+@keyframes heroFade {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: none; }
+}
+
+.hero-content { animation: heroFade 1s ease-out both; }
+.hero-image { animation: heroFade 1s ease-out 0.2s both; }
+
+/* stop anchor links hiding under the fixed navbar */
+section[id] {
+    scroll-margin-top: 60px;
+}
+
+/* no motion for people who turned it off */
+@media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .hero-content, .hero-image { animation: none; }
+}
