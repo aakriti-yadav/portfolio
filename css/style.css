@@ -568,3 +568,81 @@ img {
     .modal-box { padding: 32px 24px; }
     .modal-box h3 { font-size: 30px; }
 }
+
+/* education */
+.education {
+    padding: 120px 0;
+}
+
+.edu-head {
+    margin-bottom: 48px;
+}
+
+.edu-head h3 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.edu-uni {
+    font-size: 15px;
+    color: var(--coffee);
+    margin-bottom: 16px;
+}
+
+.edu-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 50px;
+    background: rgba(233, 154, 122, 0.25);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--coffee);
+}
+
+.edu-terms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 32px;
+    margin-bottom: 48px;
+}
+
+.edu-term {
+    padding-left: 20px;
+    border-left: 2px solid var(--sunset);
+}
+
+.edu-term-label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--sunset);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.edu-term ul {
+    list-style: none;
+}
+
+.edu-term li {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+/* module code sits above the module name */
+.edu-term li span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: var(--coffee);
+    opacity: 0.8;
+}
+
+@media (max-width: 800px) {
+    .education { padding: 80px 0; }
+    .edu-head h3 { font-size: 26px; }
+}
