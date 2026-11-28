@@ -646,3 +646,57 @@ img {
     .education { padding: 80px 0; }
     .edu-head h3 { font-size: 26px; }
 }
+
+/* skills, the night part of the page */
+.skills {
+    padding: 120px 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(42, 36, 53, 0.9) 30%, rgba(26, 20, 32, 0.95) 100%);
+}
+
+.skills .section-label {
+    color: var(--lavender);
+}
+
+.skills .section-title {
+    color: #E8E3F0;
+}
+
+.skill-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 48px;
+}
+
+.skill-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--lavender);
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-badge {
+    padding: 8px 14px;
+    background: rgba(184, 174, 212, 0.12);
+    border: 1px solid rgba(184, 174, 212, 0.25);
+    border-radius: 6px;
+    font-size: 13px;
+    color: #D8D0E5;
+}
+
+.skill-badge:hover {
+    background: rgba(184, 174, 212, 0.22);
+    border-color: var(--lavender);
+}
+
+@media (max-width: 800px) {
+    .skills { padding: 80px 0; }
+}
