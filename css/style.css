@@ -243,3 +243,56 @@ img {
     .hero-name { font-size: 64px; }
     .hero-photo { height: 340px; }
 }
+
+/* titles used by every section */
+.section-label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--sunset);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 48px;
+}
+
+/* about */
+.about {
+    padding: 120px 0;
+}
+
+.about-inner {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-inner p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--chocolate);
+    margin-bottom: 24px;
+}
+
+.coffee-accent {
+    position: absolute;
+    right: -40px;
+    top: 40%;
+    width: 140px;
+    height: 140px;
+    color: var(--coffee);
+    opacity: 0.1;
+}
+
+/* small screens */
+@media (max-width: 800px) {
+    .container { padding: 0 24px; }
+    .section-title { font-size: 36px; margin-bottom: 32px; }
+    .about { padding: 80px 0; }
+    .coffee-accent { display: none; }
+}
