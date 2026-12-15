@@ -818,3 +818,9 @@ section[id] {
     .reveal { opacity: 1; transform: none; transition: none; }
     .hero-content, .hero-image { animation: none; }
 }
+
+.edu-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
