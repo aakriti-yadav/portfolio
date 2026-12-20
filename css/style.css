@@ -85,7 +85,7 @@ img {
 .btn-secondary:hover {
     background: var(--chocolate);
     color: var(--cream);
-    transform: tranlateY(-2px);
+    transform: translateY(-2px);
 }
 
 /* navbar */
@@ -102,7 +102,7 @@ img {
 
 .nav-container {
     max-width: 1100px;
-    margin: 0auto;
+    margin: 0 auto;
     padding: 20px 40px;
     display: flex;
     justify-content: space-between;
@@ -475,12 +475,14 @@ img {
     background: rgba(26, 20, 32, 0.7);
     backdrop-filter: blur(4px);
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
-    transition: opacity 0.3s ease;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
 .modal.open {
     opacity: 1;
+    visibility: visible;
     pointer-events: auto;
 }
 
@@ -815,8 +817,10 @@ section[id] {
 
 /* no motion for people who turned it off */
 @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
     .reveal { opacity: 1; transform: none; transition: none; }
     .hero-content, .hero-image { animation: none; }
+    .modal, .modal-box { transition: none; }
 }
 
 .edu-actions {

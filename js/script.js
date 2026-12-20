@@ -1,17 +1,21 @@
 // project popups
 const modalButtons = document.querySelectorAll('[data-modal]');
 const modals = document.querySelectorAll('.modal');
+let lastFocused = null;
 
 function openModal(id) {
     const m = document.getElementById(id);
     if (!m) return console.log('no modal found for', id);
+    lastFocused = document.activeElement;
     m.classList.add('open');
     document.body.style.overflow = 'hidden';
+    m.querySelector('.modal-close').focus();
 }
 
 function closeModals() {
     modals.forEach(m => m.classList.remove('open'));
     document.body.style.overflow = '';
+    if (lastFocused) lastFocused.focus();
 }
 
 modalButtons.forEach(btn => {
@@ -25,8 +29,25 @@ modals.forEach(m => {
     });
 });
 
+// esc closes, tab stays inside the open popup
 document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeModals();
+    const open = document.querySelector('.modal.open');
+    if (!open) return;
+
+    if (e.key === 'Escape') return closeModals();
+
+    if (e.key === 'Tab') {
+        const items = open.querySelectorAll('a[href], button');
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+        }
+    }
 });
 
 // navbar goes dark once we reach the skills section

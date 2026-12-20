@@ -5,7 +5,9 @@
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <meta name="description" content="Aakriti - Computer Systems Engineering student, builder, systems thinker">
             <title>Aakriti | Portfolio</title>
-            <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
             <link rel="stylesheet" href="css/style.css">
         </head>
         <body>
@@ -245,9 +247,9 @@
 
             <!-- project popups -->
             <div class="modal" id="project-gather">
-                <div class="modal-box">
+                <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="gather-title">
                     <button type="button" class="modal-close" aria-label="Close">×</button>
-                    <h3>Gather</h3>
+                    <h3 id="gather-title">Gather</h3>
                     <p class="modal-intro">A community event website where people can browse events, make bookings and explore study zones. Built as an assignment for the Full Stack Development module (CET138).</p>
 
                     <div class="modal-section">
@@ -271,9 +273,9 @@
             </div>
 
             <div class="modal" id="project-shop">
-                <div class="modal-box">
+                <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="shop-title">
                     <button type="button" class="modal-close" aria-label="Close">×</button>
-                    <h3>Shop Management System</h3>
+                    <h3 id="shop-title">Shop Management System</h3>
                     <p class="modal-intro">An inventory and sales management system for second-hand electronics shop. A personal project, not coursework.</p>
 
                     <div class="modal-section">
